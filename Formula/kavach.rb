@@ -1,30 +1,30 @@
 class Kavach < Formula
   desc "Deterministic record, replay, and variant fix verification for stateful services"
   homepage "https://www.thekavachlabs.com"
-  version "0.2.1"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/kavachlabs/kavach/releases/download/v0.2.1/kavach_0.2.1_darwin_arm64.tar.gz"
-      sha256 "64a163dc52d8caa3f6528668b157be715d5401563dbd81189f1a95e1574a4585"
+      url "https://github.com/kavachlabs/kavach/releases/download/v0.3.0/kavach_0.3.0_darwin_arm64.tar.gz"
+      sha256 "81100f6605138e873685a4d34799cd608013926733793a4947dee33a8665a8bd"
     end
 
     on_intel do
-      url "https://github.com/kavachlabs/kavach/releases/download/v0.2.1/kavach_0.2.1_darwin_amd64.tar.gz"
-      sha256 "a6a39c57f318252b3c04d6179b3c6b5a64361344eff052b9b315a6f8c2051f76"
+      url "https://github.com/kavachlabs/kavach/releases/download/v0.3.0/kavach_0.3.0_darwin_amd64.tar.gz"
+      sha256 "1d4a87a5355d7c8a7f42741a9e811644f8104575739084c09eb2580fdcf97f38"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kavachlabs/kavach/releases/download/v0.2.1/kavach_0.2.1_linux_arm64.tar.gz"
-      sha256 "7072fd347119cd27f68f7187adeeab2786aaebd1ba5460887da3dfd54bd0e15c"
+      url "https://github.com/kavachlabs/kavach/releases/download/v0.3.0/kavach_0.3.0_linux_arm64.tar.gz"
+      sha256 "db59c79c01ea2511b3c619c0cee31207bee0942fa446d04d7eb6e63fc589a1e3"
     end
 
     on_intel do
-      url "https://github.com/kavachlabs/kavach/releases/download/v0.2.1/kavach_0.2.1_linux_amd64.tar.gz"
-      sha256 "75b1dca346e4fa8826b79d21e4e3fcb7a6b3d930bc9efcc6f581669fff2beaeb"
+      url "https://github.com/kavachlabs/kavach/releases/download/v0.3.0/kavach_0.3.0_linux_amd64.tar.gz"
+      sha256 "27df336893e0b08e31a49e7dc2c976844aa23070e914ff9b64f5630438488b96"
     end
   end
 
