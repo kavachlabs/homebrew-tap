@@ -7,24 +7,24 @@ class Kavach < Formula
   on_macos do
     on_arm do
       url "https://github.com/kavachlabs/kavach/releases/download/v0.7.0/kavach_0.7.0_darwin_arm64.tar.gz"
-      sha256 "9e3563519a750eaa5afceec4105280f81b481e29a69de9b522ab4632fd7a325d"
+      sha256 "7e1d2fbe7ada1352d50703696031b705077da8d58dcd2bf9f69a7b085419515b"
     end
 
     on_intel do
       url "https://github.com/kavachlabs/kavach/releases/download/v0.7.0/kavach_0.7.0_darwin_amd64.tar.gz"
-      sha256 "39338e83f021e82e7d76aec5c9aa9356fce121a08087d402e0f8b0b7764ebb7e"
+      sha256 "ff5d775184ecaaeb1c99c0ae6336bb87ac41de071149f4451372dc91ef0eae97"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/kavachlabs/kavach/releases/download/v0.7.0/kavach_0.7.0_linux_arm64.tar.gz"
-      sha256 "74c5d3daf85da0eb5d1f0aa0bad96910a3a17a6933b644470a6f9283a6bd094c"
+      sha256 "7b910935cf7837c10cd277b19feb3327d27f165ba441b2a15cb54b87f592f68f"
     end
 
     on_intel do
       url "https://github.com/kavachlabs/kavach/releases/download/v0.7.0/kavach_0.7.0_linux_amd64.tar.gz"
-      sha256 "97cb9f4388c2258a6e211e402604c94150634f1dcdf46c9a68520d7a7f395d8d"
+      sha256 "7a63a399ebce4bdbdcfa2e20a5e713572e112d15260a6f210a9eb6238cf37cd6"
     end
   end
 
